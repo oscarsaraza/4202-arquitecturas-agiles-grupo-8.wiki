@@ -1,5 +1,3 @@
-# ASR
-
 1. Como stakeholder quiero que toda la solución tenga una disponibilidad mensual del 99.95% mensual.
 2. Como stakeholder quiero que la solución tenga una respuesta de menos de 2 segundos en tareas criticas(Localizar un producto o consultar un pedido).
 3. Como stakeholder quiero que el sistema soporte 400 pedidos por minuto en campañas sanitarias para evitar caídas de servicio.
