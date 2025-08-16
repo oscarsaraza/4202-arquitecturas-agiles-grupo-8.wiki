@@ -1,0 +1,5 @@
+| Historia | Descripcion |
+|----------|-------------|
+| HA-001   | Como Director de Tecnología, quiero que todos los servicios críticos del sistema estén distribuidos en al menos dos zonas de disponibilidad por país/región, para que el sistema continúe operando sin interrupciones cuando una zona falle completamente, garantizando el 99.95% de disponibilidad mensual requerida para operaciones críticas. |
+| HA-002   | Como Arquitecto de Sistemas, quiero implementar un monitor Ping-Echo para el tracking de camiones en tiempo real, para detectar fallos de comunicación en menos de 30 segundos y mantener visibilidad operativa continua del estado de la flota. |
+| HA-003   | Como Jefe DevOps, quiero implementar despliegues con zero-downtime para todas las actualizaciones del sistema, para que las nuevas versiones se puedan desplegar sin interrumpir las operaciones críticas del sistema, validando la estabilidad antes del despliegue completo |
