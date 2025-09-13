@@ -1,5 +1,3 @@
-# Historias de Arquitectura – Seguridad en MediSupply
-
 | **Código** | **Historia** | **Atributo de Calidad** |
 |------------|--------------|--------------------------|
 | HA01 | Como administrador, cuando un proveedor intente ingresar al sistema, dado que el sistema opera normalmente, quiero que se exija autenticación multifactor, para evitar que suplanten la identidad de un proveedor legítimo. Esto debe suceder 100% de las veces. | Confidencialidad |
